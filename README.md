@@ -1,5 +1,6 @@
 # Yunzai-js（某菜大插件包不会做只能写一些js小插件）
 
+![](https://api.moedog.org/count/@Daroach:Yunzai-js?theme=booru-lewd)
 
 #### 🥦抢管理js插件介绍
 
